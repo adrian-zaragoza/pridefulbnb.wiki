@@ -19,7 +19,7 @@ pridefulb&b, a misterb&b clone, is a travel website that has LGBTQ-friendly shor
 * Users can also use Google Maps to and view places based on the map view.
 
 ## 6. Reviews (04/17/2021, 1 day)
-*Logged in users that have booked the place can review the place.
+* Logged in users that have booked the place can review the place.
 
 ## 7. Production README (04/18/2021, 0.5 days)
 
