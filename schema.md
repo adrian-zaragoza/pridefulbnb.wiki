@@ -36,3 +36,6 @@
 | `owner_id`            | integer       | not null, indexed, foreign key |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
+
+* owner_id references users
+* index on owner_id
