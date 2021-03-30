@@ -43,3 +43,19 @@
 * `owner_id` references `users`
 * index on `owner_id`
 * index on `location`
+
+# bookings
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `traveler_id`   | integer       | not null, indexed, foreign_key |
+| `place_id`      | integer       | not null, indexed, foreign_key |
+| `start_stay`    | date          | not null                       |
+| `end_stay`      | date          | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* `traveler_id` references `users`
+* `place_id` references `places`
+* index on `traveler_id`
+* index on `place_id`
