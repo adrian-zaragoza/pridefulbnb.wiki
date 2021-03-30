@@ -59,3 +59,18 @@
 * `place_id` references `places`
 * index on `traveler_id`
 * index on `place_id`
+
+# reviews
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `body`          | text          | not null                       |
+| `author_id`     | integer       | not null, indexed, foreign key |
+| `place_id`      | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* `author_id` references `users`
+* `place_id` references `places`
+* index on `author_id`
+* index on `place_id`
