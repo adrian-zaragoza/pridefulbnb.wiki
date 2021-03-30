@@ -48,8 +48,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `traveler_id`   | integer       | not null, indexed, foreign_key |
-| `place_id`      | integer       | not null, indexed, foreign_key |
+| `traveler_id`   | integer       | not null, indexed, foreign key |
+| `place_id`      | integer       | not null, indexed, foreign key |
 | `start_stay`    | date          | not null                       |
 | `end_stay`      | date          | not null                       |
 | `created_at`    | datetime      | not null                       |
