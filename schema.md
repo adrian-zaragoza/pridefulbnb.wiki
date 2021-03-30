@@ -15,6 +15,9 @@
 | `created_at`       | datetime      | not null                  |
 | `updated_at`       | datetime      | not null                  |
 
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+
 # places
 | **column name**       | **data type** | **details**                    |
 |-----------------------|---------------|--------------------------------|
@@ -37,5 +40,6 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-* owner_id references `users`
-* index on owner_id
+* `owner_id` references `users`
+* index on `owner_id`
+* index on `location`
