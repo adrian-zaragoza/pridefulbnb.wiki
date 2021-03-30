@@ -12,3 +12,27 @@
 | `phone_number`     | integer       | not null                  |
 | `gender`           | string        | not null                  |
 | `identity`         | string        | not null                  |
+| `created_at`       | datetime      | not null                  |
+| `updated_at`       | datetime      | not null                  |
+
+# places
+| **column name**       | **data type** | **details**                    |
+|-----------------------|---------------|--------------------------------|
+| `id`                  | integer       | not null, primary key          |
+| `title`               | string        | not null                       |
+| `location`            | string        | not null, indexed              |
+| `type_of_place`       | string        | not null                       |
+| `max_guests`          | integer       | not null                       |
+| `num_of_bedrooms`     | integer       | not null                       |
+| `num_of_bathrooms`    | integer       | not null                       |
+| `num_of_beds`         | integer       | not null                       |
+| `about`               | text          | not null                       |
+| `nearby_attractions`  | text          |                                |
+| `rules`               | text          |                                |
+| `price_per_day`       | integer       | not null                       |
+| `cancellation_policy` | text          | not null                       |
+| `check_in_from`       | time          | not null                       |
+| `check_out_before`    | time          | not null                       |
+| `owner_id`            | integer       | not null, indexed, foreign key |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
