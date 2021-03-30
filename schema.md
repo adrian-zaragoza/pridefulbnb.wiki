@@ -9,6 +9,6 @@
 | `last_name`        | string        | not null                  |
 | `birth_date`       | date          | not null                  |
 | `current_location` | string        | not null                  |
-| `phone_number`     | string        | not null                  |
+| `phone_number`     | integer       | not null                  |
 | `gender`           | string        | not null                  |
 | `identity`         | string        | not null                  |
