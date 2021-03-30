@@ -1,4 +1,4 @@
-# users
+## `users`
 | **column name**    | **data type** | **details**               |
 |--------------------|---------------|---------------------------|
 | `id`               | integer       | not null, primary key     |
@@ -18,7 +18,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-# places
+## `places`
 | **column name**       | **data type** | **details**                    |
 |-----------------------|---------------|--------------------------------|
 | `id`                  | integer       | not null, primary key          |
@@ -44,7 +44,7 @@
 * index on `owner_id`
 * index on `location`
 
-# bookings
+## `bookings`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -60,7 +60,7 @@
 * index on `traveler_id`
 * index on `place_id`
 
-# reviews
+## `reviews`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
