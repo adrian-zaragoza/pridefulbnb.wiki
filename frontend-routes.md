@@ -5,6 +5,6 @@
   * `Search Page`
 * `/placeId`
   * `Show Page for the Place`
-  *`Review Form`
+  * `Review Form`
 * `/booking`
   * `Booking Form`
