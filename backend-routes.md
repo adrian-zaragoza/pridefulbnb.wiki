@@ -8,5 +8,5 @@
 * `POST /api/session` for log in
 * `DELETE /api/session` for log out
 
-## `places`
+### `places`
 * 
