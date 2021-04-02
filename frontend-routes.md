@@ -3,7 +3,7 @@
   * `Splash`
 * `/search`
   * `Search Page`
-* `/placeId`
+* `/places/:placeId`
   * `Show Page for the Place`
   * `Review Form`
 * `/booking`
