@@ -19,7 +19,9 @@
 * `POST /api/users`
 
 ### `bookings`
-* `GET /api/bookings/:id
+* `GET /api/bookings/:id`
+* `POST /api/bookings/:id`
 
 ### `reviews`
-* `GET /api/places_id/reviews
+* `GET /api/places_id/reviews`
+* `POST /api/places_id/reviews`
