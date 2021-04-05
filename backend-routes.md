@@ -20,7 +20,7 @@
 
 ### `bookings`
 * `GET /api/bookings/:id`
-* `POST /api/bookings/:id`
+* `POST /api/bookings`
 
 ### `reviews`
 * `GET /api/places_id/reviews`
