@@ -2,7 +2,7 @@ Welcome to the pridefullbnb wiki!
 
 # pridefulbnb Design Documents
 
-[pridefulbnb Live](#)
+[pridefulbnb Live](https://pridefulbnb.herokuapp.com/#/)
 
 * [MVP list](https://github.com/adrian-zaragoza/pridefulbnb/wiki/mvp-list)
 * [Schema](https://github.com/adrian-zaragoza/pridefulbnb/wiki/schema)
