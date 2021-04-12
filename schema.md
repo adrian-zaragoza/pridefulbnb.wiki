@@ -36,8 +36,8 @@
 | `rules`               | text          |                                |
 | `price_per_day`       | integer       | not null                       |
 | `cancellation_policy` | text          | not null                       |
-| `check_in_from`       | time          | not null                       |
-| `check_out_before`    | time          | not null                       |
+| `check_in_from`       | string        | not null                       |
+| `check_out_before`    | string        | not null                       |
 | `owner_id`            | integer       | not null, indexed, foreign key |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
