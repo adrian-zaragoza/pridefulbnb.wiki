@@ -54,6 +54,8 @@
 | `place_id`      | integer       | not null, indexed, foreign key |
 | `start_stay`    | date          | not null                       |
 | `end_stay`      | date          | not null                       |
+| `num_guests`    | integer       | not null                       |
+| `total`         | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
